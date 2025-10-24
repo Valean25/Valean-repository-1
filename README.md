@@ -1,11 +1,11 @@
-# Valean-repository-1
 
-// Jonathan A Ramirez
 
-// date
+// xavier jacques
 
-// Exercise or Lab name 
+// date 10/24/25
+
+// Exercise or Lab name Choose your adventure 
 
 // Brief Description of what you did. 
-
-// Person 
+You have to choose your adventure of the game about a meatball
+// Person Joseph, Nathan, xavier
